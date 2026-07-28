@@ -1,0 +1,14 @@
+{
+  "name": "mailer",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build:email": "mjml template.mjml -o template.html",
+    "watch:email": "mjml template.mjml -w -o template.html",
+    "send": "npm run build:email && node sendEmail.js"
+  },
+  "dependencies": {
+    "mjml": "^5.4.0",
+    "nodemailer": "^9.0.3"
+  }
+}

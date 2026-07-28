@@ -1,0 +1,408 @@
+<mjml>
+  <mj-head>
+    <mj-title>AURA Genesis: The Future of Motion</mj-title>
+    <mj-preview>Discover the new standard in electric luxury mobility. Reserve your AURA Genesis today.</mj-preview>
+    
+    <!-- Web Fonts -->
+    <mj-font name="Playfair Display" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;display=swap" />
+    <mj-font name="Inter" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" />
+    
+    <!-- Design System Attributes -->
+    <mj-attributes>
+      <mj-all font-family="Inter, Helvetica Neue, Arial, sans-serif" padding="0px" margin="0px" />
+      
+      <!-- Colors & Backgrounds -->
+      <mj-class name="bg-dark" background-color="#0a0a0a" />
+      <mj-class name="bg-slate" background-color="#141414" />
+      <mj-class name="bg-white" background-color="#ffffff" />
+      <mj-class name="bg-light" background-color="#f4f5f7" />
+      <mj-class name="text-white" color="#ffffff" />
+      <mj-class name="text-dark" color="#0a0a0a" />
+      <mj-class name="text-gray" color="#888888" />
+      <mj-class name="accent-gold" color="#d4af37" />
+      
+      <!-- Typography -->
+      <mj-class name="display" font-family="Playfair Display, Georgia, serif" font-size="48px" line-height="56px" font-weight="700" />
+      <mj-class name="h2" font-family="Playfair Display, Georgia, serif" font-size="36px" line-height="44px" font-weight="600" />
+      <mj-class name="h3" font-family="Inter, sans-serif" font-size="20px" line-height="28px" font-weight="600" />
+      <mj-class name="body-text" font-size="16px" line-height="26px" font-weight="300" />
+      <mj-class name="small-text" font-size="12px" line-height="18px" font-weight="400" />
+      <mj-class name="eyebrow" font-size="11px" line-height="16px" font-weight="600" letter-spacing="2px" text-transform="uppercase" />
+      
+      <!-- Buttons -->
+      <mj-class name="btn-primary" background-color="#d4af37" color="#ffffff" font-size="14px" font-weight="600" text-transform="uppercase" letter-spacing="1px" border-radius="0px" inner-padding="16px 32px" />
+      <mj-class name="btn-secondary" background-color="transparent" border="1px solid #ffffff" color="#ffffff" font-size="14px" font-weight="600" text-transform="uppercase" letter-spacing="1px" border-radius="0px" inner-padding="15px 31px" />
+      <mj-class name="btn-dark" background-color="transparent" border="1px solid #0a0a0a" color="#0a0a0a" font-size="14px" font-weight="600" text-transform="uppercase" letter-spacing="1px" border-radius="0px" inner-padding="15px 31px" />
+      
+      <!-- Standard Spacing -->
+      <mj-class name="section-padding" padding="80px 20px" />
+      <mj-class name="element-spacing" padding-bottom="20px" />
+    </mj-attributes>
+    
+    <mj-style>
+      @media only screen and (max-width: 480px) {
+        .mobile-center div {
+          text-align: center !important;
+        }
+        .mobile-stack {
+          padding-top: 40px !important;
+        }
+        .display-text div {
+          font-size: 36px !important;
+          line-height: 42px !important;
+        }
+        .hero-padding > table > tbody > tr > td {
+          padding: 60px 20px !important;
+        }
+      }
+      .hover-link:hover {
+        color: #d4af37 !important;
+        text-decoration: none !important;
+      }
+      .card-hover:hover {
+        opacity: 0.9 !important;
+      }
+    </mj-style>
+  </mj-head>
+  
+  <mj-body background-color="#f4f5f7">
+    
+    <!-- SECTION 1: Navigation -->
+    <mj-section mj-class="bg-dark" padding="20px">
+      <mj-column vertical-align="middle" width="30%">
+        <mj-text mj-class="text-white h3" align="left" font-family="Playfair Display, Georgia, serif" letter-spacing="3px">
+          A U R A
+        </mj-text>
+      </mj-column>
+      <mj-column vertical-align="middle" width="70%">
+        <mj-navbar hamburger="hamburger" ico-color="#ffffff">
+          <mj-navbar-link href="#models" mj-class="text-white eyebrow" css-class="hover-link">Models</mj-navbar-link>
+          <mj-navbar-link href="#experience" mj-class="text-white eyebrow" css-class="hover-link">Experience</mj-navbar-link>
+          <mj-navbar-link href="#energy" mj-class="text-white eyebrow" css-class="hover-link">Energy</mj-navbar-link>
+          <mj-navbar-link href="#reserve" mj-class="accent-gold eyebrow" css-class="hover-link">Reserve</mj-navbar-link>
+        </mj-navbar>
+      </mj-column>
+    </mj-section>
+
+    <!-- SECTION 2: Cinematic Hero -->
+    <mj-wrapper padding="0" background-color="#000000">
+      <mj-hero
+        mode="fluid-height"
+        background-width="800px"
+        background-height="600px"
+        background-url="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=1200&amp;q=80"
+        background-color="#0a0a0a"
+        padding="120px 30px"
+        css-class="hero-padding">
+        
+        <mj-text mj-class="accent-gold eyebrow" align="center" padding-bottom="15px">
+          Introducing the Genesis
+        </mj-text>
+        
+        <mj-text mj-class="text-white display" css-class="display-text" align="center" padding-bottom="25px">
+          THE FUTURE <br/>OF MOTION
+        </mj-text>
+        
+        <mj-text mj-class="text-white body-text" align="center" padding-bottom="40px" padding-left="20px" padding-right="20px">
+          Aerospace engineering meets uncompromising luxury. <br/>Experience the first ever fully-electric grand tourer by AURA.
+        </mj-text>
+        
+        <mj-button mj-class="btn-primary" href="#reserve">
+          Build Your AURA
+        </mj-button>
+        
+      </mj-hero>
+    </mj-wrapper>
+
+    <!-- SECTION 3: Brand Statement -->
+    <mj-section mj-class="bg-white section-padding">
+      <mj-column width="80%">
+        <mj-text mj-class="text-dark h2" align="center" padding-bottom="30px">
+          "A masterpiece of engineering, designed to completely redefine your relationship with the road."
+        </mj-text>
+        <mj-divider border-width="1px" border-color="#d4af37" width="60px" padding-bottom="30px" />
+        <mj-text mj-class="text-gray body-text" align="center">
+          Every curve, every material, and every line of code in the AURA Genesis has been meticulously crafted to deliver an unprecedented driving experience. From the whisper-quiet cabin to the breathtaking acceleration, luxury has a new benchmark.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- SECTION 4: Split Feature (Left Text, Right Image) -->
+    <mj-section mj-class="bg-light" padding="0px">
+      <mj-column width="50%" vertical-align="middle" padding="60px 40px" css-class="mobile-center">
+        <mj-text mj-class="text-dark eyebrow" padding-bottom="15px">
+          Aerodynamics
+        </mj-text>
+        <mj-text mj-class="text-dark h2" padding-bottom="20px" font-size="28px" line-height="36px">
+          Sculpted by the Wind
+        </mj-text>
+        <mj-text mj-class="text-gray body-text" padding-bottom="30px">
+          Our patented active aerodynamic system adapts to your speed in real-time, reducing drag to an industry-leading 0.19 Cd while maximizing downforce for superior handling.
+        </mj-text>
+        <mj-button mj-class="btn-dark" align="left" href="#aero">
+          Discover Engineering
+        </mj-button>
+      </mj-column>
+      <mj-column width="50%" vertical-align="middle">
+        <mj-image src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Aerodynamic car exterior" fluid-on-mobile="true" />
+      </mj-column>
+    </mj-section>
+
+    <!-- SECTION 5: Split Feature (Left Image, Right Text) -->
+    <mj-section mj-class="bg-light" padding="0px" direction="rtl">
+      <mj-column width="50%" vertical-align="middle" padding="60px 40px" css-class="mobile-center mobile-stack">
+        <mj-text mj-class="text-dark eyebrow" padding-bottom="15px">
+          Intelligent Interior
+        </mj-text>
+        <mj-text mj-class="text-dark h2" padding-bottom="20px" font-size="28px" line-height="36px">
+          A Sanctuary in Motion
+        </mj-text>
+        <mj-text mj-class="text-gray body-text" padding-bottom="30px">
+          Step into a cabin crafted from sustainably sourced vegan leather and reclaimed open-pore wood. The panoramic glass roof and biometric climate control ensure you arrive refreshed.
+        </mj-text>
+        <mj-button mj-class="btn-dark" align="left" href="#interior">
+          Explore the Cabin
+        </mj-button>
+      </mj-column>
+      <mj-column width="50%" vertical-align="middle">
+        <mj-image src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxury car interior" fluid-on-mobile="true" />
+      </mj-column>
+    </mj-section>
+
+    <!-- SECTION 6: Three-Card Benefits -->
+    <mj-section mj-class="bg-white section-padding">
+      <mj-column width="100%">
+        <mj-text mj-class="text-dark h2" align="center" padding-bottom="60px">
+          Uncompromised Innovation
+        </mj-text>
+      </mj-column>
+      
+      <!-- Card 1 -->
+      <mj-column width="33.33%" padding="0 15px 30px 15px">
+        <mj-image src="https://images.unsplash.com/photo-1617788138017-80ad40651399?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="Charging technology" border-radius="4px" padding-bottom="20px" css-class="card-hover"/>
+        <mj-text mj-class="text-dark h3" align="center" padding-bottom="10px">Hyper-Charge</mj-text>
+        <mj-text mj-class="text-gray body-text" align="center" font-size="14px" line-height="22px">
+          Add 200 miles of range in just 12 minutes with our 800V architecture.
+        </mj-text>
+      </mj-column>
+
+      <!-- Card 2 -->
+      <mj-column width="33.33%" padding="0 15px 30px 15px">
+        <mj-image src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="AI Autopilot" border-radius="4px" padding-bottom="20px" css-class="card-hover"/>
+        <mj-text mj-class="text-dark h3" align="center" padding-bottom="10px">AURA Pilot™</mj-text>
+        <mj-text mj-class="text-gray body-text" align="center" font-size="14px" line-height="22px">
+          Level 3 autonomous driving powered by a neural net of 24 optical and LiDAR sensors.
+        </mj-text>
+      </mj-column>
+
+      <!-- Card 3 -->
+      <mj-column width="33.33%" padding="0 15px 30px 15px">
+        <mj-image src="https://images.unsplash.com/photo-1502877338535-766e1452684a?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="Safety frame" border-radius="4px" padding-bottom="20px" css-class="card-hover"/>
+        <mj-text mj-class="text-dark h3" align="center" padding-bottom="10px">Titanium Core</mj-text>
+        <mj-text mj-class="text-gray body-text" align="center" font-size="14px" line-height="22px">
+          A rigid aerospace-grade titanium chassis providing unmatched passenger protection.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- SECTION 7: Product Showcase & Specifications -->
+    <mj-section mj-class="bg-dark section-padding">
+      <mj-column width="100%">
+        <mj-text mj-class="accent-gold eyebrow" align="center" padding-bottom="10px">
+          The Specs
+        </mj-text>
+        <mj-text mj-class="text-white h2" align="center" padding-bottom="40px">
+          Genesis Performance
+        </mj-text>
+        
+        <mj-image src="https://images.unsplash.com/photo-1614026480209-cd9934144671?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="AURA Genesis side profile" padding-bottom="40px" />
+        
+        <!-- Specifications Table -->
+        <mj-table color="#ffffff" font-family="Inter, sans-serif" font-size="16px" padding-bottom="40px">
+          <tr style="border-bottom:1px solid #333333; text-align:left;">
+            <th style="padding:15px 10px; font-weight:600; text-transform:uppercase; font-size:12px; color:#888;">Specification</th>
+            <th style="padding:15px 10px; font-weight:600; text-transform:uppercase; font-size:12px; color:#888;">Genesis RWD</th>
+            <th style="padding:15px 10px; font-weight:600; text-transform:uppercase; font-size:12px; color:#d4af37;">Genesis AWD Performance</th>
+          </tr>
+          <tr style="border-bottom:1px solid #333333;">
+            <td style="padding:15px 10px; color:#fff;">0-60 mph</td>
+            <td style="padding:15px 10px; color:#ccc;">4.2s</td>
+            <td style="padding:15px 10px; color:#fff; font-weight:600;">2.1s</td>
+          </tr>
+          <tr style="border-bottom:1px solid #333333;">
+            <td style="padding:15px 10px; color:#fff;">EPA Est. Range</td>
+            <td style="padding:15px 10px; color:#ccc;">380 miles</td>
+            <td style="padding:15px 10px; color:#fff; font-weight:600;">440 miles</td>
+          </tr>
+          <tr style="border-bottom:1px solid #333333;">
+            <td style="padding:15px 10px; color:#fff;">Top Speed</td>
+            <td style="padding:15px 10px; color:#ccc;">155 mph</td>
+            <td style="padding:15px 10px; color:#fff; font-weight:600;">200 mph</td>
+          </tr>
+          <tr>
+            <td style="padding:15px 10px; color:#fff;">Starting Price</td>
+            <td style="padding:15px 10px; color:#ccc;">$89,900</td>
+            <td style="padding:15px 10px; color:#fff; font-weight:600;">$134,900</td>
+          </tr>
+        </mj-table>
+        
+        <mj-button mj-class="btn-primary" href="#compare">
+          Compare All Models
+        </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <!-- SECTION 8: Statistics -->
+    <mj-section background-color="#d4af37" padding="40px 20px">
+      <mj-group>
+        <mj-column width="25%">
+          <mj-text color="#ffffff" font-family="Playfair Display, serif" font-size="32px" font-weight="700" align="center" padding-bottom="5px">
+            10K+
+          </mj-text>
+          <mj-text color="#ffffff" font-family="Inter, sans-serif" font-size="11px" font-weight="600" text-transform="uppercase" align="center" letter-spacing="1px">
+            Pre-orders
+          </mj-text>
+        </mj-column>
+        <mj-column width="25%">
+          <mj-text color="#ffffff" font-family="Playfair Display, serif" font-size="32px" font-weight="700" align="center" padding-bottom="5px">
+            1,020
+          </mj-text>
+          <mj-text color="#ffffff" font-family="Inter, sans-serif" font-size="11px" font-weight="600" text-transform="uppercase" align="center" letter-spacing="1px">
+            Horsepower
+          </mj-text>
+        </mj-column>
+        <mj-column width="25%">
+          <mj-text color="#ffffff" font-family="Playfair Display, serif" font-size="32px" font-weight="700" align="center" padding-bottom="5px">
+            0
+          </mj-text>
+          <mj-text color="#ffffff" font-family="Inter, sans-serif" font-size="11px" font-weight="600" text-transform="uppercase" align="center" letter-spacing="1px">
+            Emissions
+          </mj-text>
+        </mj-column>
+        <mj-column width="25%">
+          <mj-text color="#ffffff" font-family="Playfair Display, serif" font-size="32px" font-weight="700" align="center" padding-bottom="5px">
+            24/7
+          </mj-text>
+          <mj-text color="#ffffff" font-family="Inter, sans-serif" font-size="11px" font-weight="600" text-transform="uppercase" align="center" letter-spacing="1px">
+            Concierge
+          </mj-text>
+        </mj-column>
+      </mj-group>
+    </mj-section>
+
+    <!-- SECTION 9: Image Gallery -->
+    <mj-section mj-class="bg-white" padding="40px 20px 10px 20px">
+      <mj-column width="100%">
+        <mj-text mj-class="text-dark h2" align="center" padding-bottom="30px">
+          The Gallery
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    
+    <mj-section mj-class="bg-white" padding="0px 10px 20px 10px">
+  <!-- Gallery Row 1 -->
+  <mj-column width="50%" padding="0px 10px">
+    <mj-image 
+      src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=80" 
+      alt="Headlight detail" 
+      css-class="card-hover" 
+      padding="0px"
+      width="270px"
+      height="180px"
+      border-radius="8px" />
+  </mj-column>
+
+  <mj-column width="50%" padding="0px 10px">
+    <mj-image 
+      src="https://images.unsplash.com/photo-1611016186353-9af58c69a533?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=600&amp;h=400&amp;q=80" 
+      alt="Wheel detail" 
+      css-class="card-hover" 
+      padding="0px"
+      width="270px"
+      height="180px"
+      border-radius="8px" />
+  </mj-column>
+</mj-section>
+
+    <!-- SECTION 10: Testimonial -->
+    <mj-section mj-class="bg-light section-padding">
+      <mj-column width="80%">
+        <!-- Quote Icon (Using a character for simplicity and compatibility) -->
+        <mj-text align="center" font-family="Georgia, serif" font-size="72px" color="#d4af37" line-height="0px" padding-top="30px" padding-bottom="10px">
+          “
+        </mj-text>
+        <mj-text mj-class="text-dark h2" align="center" font-size="24px" line-height="34px" font-style="italic" padding-bottom="30px">
+          Driving the AURA Genesis feels less like operating a machine and more like piloting the future. It is breathtakingly fast, yet incredibly serene. A true paradigm shift.
+        </mj-text>
+        
+        <mj-image src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=200&amp;q=80" alt="Elena Rodriguez" width="60px" border-radius="30px" padding-bottom="15px" />
+        
+        <mj-text mj-class="text-dark eyebrow" align="center" letter-spacing="1px" padding-bottom="5px">
+          Elena Rodriguez
+        </mj-text>
+        <mj-text mj-class="text-gray small-text" align="center">
+          Editor-in-Chief, Modern Motor Magazine
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- SECTION 11: Final CTA -->
+    <mj-wrapper padding="0">
+      <mj-hero
+        mode="fluid-height"
+        background-width="800px"
+        background-height="500px"
+        background-url="https://images.unsplash.com/photo-1551830820-330a71b99659?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=1200&amp;q=80"
+        background-color="#0a0a0a"
+        padding="100px 20px">
+        
+        <mj-text mj-class="text-white display" css-class="display-text" align="center" padding-bottom="20px">
+          Your Journey Begins
+        </mj-text>
+        <mj-text mj-class="text-white body-text" align="center" padding-bottom="40px">
+          Production slots for the Genesis Founder's Edition are strictly limited.<br/> Secure yours today with a fully refundable deposit.
+        </mj-text>
+        
+        <mj-button mj-class="btn-primary" href="#reserve-now" padding-bottom="20px">
+          Reserve Now — $1,000
+        </mj-button>
+        <mj-button mj-class="btn-secondary" href="#book-test-drive">
+          Book a Test Drive
+        </mj-button>
+        
+      </mj-hero>
+    </mj-wrapper>
+
+    <!-- SECTION 12: Premium Footer -->
+    <mj-section mj-class="bg-slate" padding="60px 20px 20px 20px">
+      <mj-column width="100%">
+        <mj-text mj-class="text-white h3" align="center" font-family="Playfair Display, serif" letter-spacing="4px" padding-bottom="20px">
+          A U R A
+        </mj-text>
+        <mj-text mj-class="text-gray small-text" align="center" padding-bottom="30px">
+          Aura Motors, Inc. • 100 Innovation Drive • Palo Alto, CA 94304
+        </mj-text>
+        
+        <mj-social font-size="14px" icon-size="30px" mode="horizontal" padding-bottom="30px">
+          <mj-social-element name="instagram" href="#instagram" background-color="#333333" padding="0 10px"></mj-social-element>
+          <mj-social-element name="twitter" href="#twitter" background-color="#333333" padding="0 10px"></mj-social-element>
+          <mj-social-element name="youtube" href="#youtube" background-color="#333333" padding="0 10px"></mj-social-element>
+          <mj-social-element name="linkedin" href="#linkedin" background-color="#333333" padding="0 10px"></mj-social-element>
+        </mj-social>
+        
+        <mj-divider border-width="1px" border-color="#333333" width="100%" padding-bottom="20px" />
+        
+        <mj-text align="center" font-size="12px" color="#666666" line-height="18px">
+          <a href="#privacy" style="color: #666666; text-decoration: none; padding: 0 10px;">Privacy Policy</a> | 
+          <a href="#terms" style="color: #666666; text-decoration: none; padding: 0 10px;">Terms of Service</a> | 
+          <a href="#unsubscribe" style="color: #666666; text-decoration: underline; padding: 0 10px;">Unsubscribe</a>
+        </mj-text>
+        
+        <mj-text align="center" font-size="10px" color="#444444" padding-top="20px">
+          © 2026 Aura Motors, Inc. All rights reserved. Vehicle specifications subject to change without notice. Range estimates based on preliminary EPA testing.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+  </mj-body>
+</mjml>
